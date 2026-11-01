@@ -66,7 +66,7 @@ ___
 Neppari toteuttaa yhteistyössä Ahjolan kanssa maksuttoman neurokirjon nuorten vertaisryhmän. 
 
 Vertaisryhmän kokoontuminen on kerran kuukaudessa lauantaisin klo 14-17.
-Kevään 2026 tapaamispäivät ovat 17.1., 14.2., 14.3.(mennään kaupungille!), 18.4., 9.5. ja 13.6.
+Syksyn 2026 tapaamispäivät ovat 5.9, 3.10, 7.11 ja 5.12.
 Takempaa tietoa tapaamisten sisällöstä tai tapaamisten siirtymisistä sairastapauksissa saat suoraan Niinalta. 🙂 Ryhmälle on oma whats-app keskustelu, johon pääsee osaksi käymällä ensimmäisen kerran ryhmässä.
 
 Tapaamispaikkana toimii Ahjolan tyttöjen ja poikien tupa osoitteessa Pispalan Valtatie 45. Joskus tapaamme myös muualla.
@@ -85,7 +85,7 @@ Nuoret suunnittelevat ohjaajan avulla yhteistä tekemistä kokoontumiskerroille 
 
 > Lue lisää ryhmästä [blogistani!](https://www.neppari.net/blogi/ammatillisesti-ohjattu-vertaistukiryhma-nuorille/)
 
-[![Kevään 2026 nepsy-ryhmän mainoskuva](/tiedostot/nepsy-ryhman-mainos-kevat-2026.png#group-ad)](/tiedostot/nepsy-ryhman-mainos-kevat-2026.pdf)
+[![Kevään 2026 nepsy-ryhmän mainoskuva](/tiedostot/nepsy-ryhman-mainos-syksy-2026.png#group-ad)](/tiedostot/nepsy-ryhman-mainos-syksy-2026.pdf)
 
 Klikkaamalla kuvaa voit ladata mainoksen PDF-version.
 
