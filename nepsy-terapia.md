@@ -8,7 +8,7 @@ polaroid: niina-ja-riksu-ikkunalaudalla
 ---
 Ilman lähetettä tai diagnooseja terapiaan!
 
-> Ratkaisukeskeinen nepsy-terapia voi olla lyhytterapiaa tai pidempiaikainen terapia, johon on mahdollista päästä heti, jonottamatta. Näin ongelmiin voidaan tarttua välittömästi niiden ilmettyä eivätkä ne pääse kasvamaan liian suuriksi.
+> Ratkaisukeskeinen nepsy-terapia voi olla lyhytterapiaa tai pidempiaikainen terapia, johon on mahdollista päästä heti, jonottamatta. Näin ongelmiin voidaan tarttua välittömästi niiden ilmettyä eivätkä ne pääse kasvamaan liian suuriksi. Lisäksi opiskelen juuri integratiiviseksi psykoterapeutiksi ja hyödynnän hyvin laajasti psykoterapiakentän eri menetelmiä ja lähestymistapoja.
 
 Ratkaisukeskeisyys merkitsee keskittymistä toiveisiin, onnistumisen elementteihin, hyvään omannäköiseen elämään, unelmiin, tavoitteisiin, voimavaroihin, edistykseen ja ratkaisuideoihin. Meidän ei kuitenkaan tarvitse välttää ongelmista keskustelemista, sillä ongelmat nähdään viittoina, jotka osoittavat kohti toivetilaa ja tavoitteita sekä auttavat meitä pohtimaan sitä, mitä haluaa muuttaa tai saavuttaa. Jokainen ongelma pitää siis sisällään muutostoiveen, jota kohti lähdemme yhdessä kulkemaan.
 
